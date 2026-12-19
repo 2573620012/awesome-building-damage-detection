@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="搜索建筑损伤检测论文、数据集和代码，按损伤类型与研究任务筛选。">
+  <title>建筑损伤检测资源库</title>
+  <link rel="stylesheet" href="./site/style.css">
+  <script type="module" src="./site/app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav aria-label="资源链接">
+        <span>建筑损伤检测</span>
+        <a href="https://github.com/2573620012/awesome-building-damage-detection">GitHub 仓库 ↗</a>
+      </nav>
+      <h1>建筑损伤检测资源库</h1>
+      <p>查找建筑近景、桥梁巡检和灾后遥感中的论文、数据集与代码。</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <form id="filters" role="search" aria-label="筛选资源">
+      <label class="search">关键词<input id="query" type="search" placeholder="例如 HRCDS、裂缝、SAR" autocomplete="off"></label>
+      <label>损伤类型<select id="damage"><option value="">全部损伤类型</option></select></label>
+      <label>任务<select id="task"><option value="">全部任务</option></select></label>
+      <button type="reset">清空筛选</button>
+    </form>
+    <div class="result-bar">
+      <p id="status" role="status">正在读取资源目录…</p>
+      <a href="https://github.com/2573620012/awesome-building-damage-detection/blob/main/catalog/README.md">查看原始目录 ↗</a>
+    </div>
+    <div id="results"></div>
+    <noscript>请启用 JavaScript 使用搜索和筛选，或通过上方链接查看原始目录。</noscript>
+  </main>
+</body>
+</html>
