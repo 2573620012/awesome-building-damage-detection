@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+data/
+datasets/
+weights/
+checkpoints/
+runs/
+.env
